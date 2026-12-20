@@ -1,0 +1,31 @@
+model,MAE_kWh,RMSE_kWh,WAPE_%,Ort_hata_kWh,egitim_suresi_sn,baseline_e_gore_iyilesme_%
+Ridge A (alpha=0.1),2.45,3.21,17.67,-0.07,0.01,10.42
+Ridge A (alpha=1),2.46,3.23,17.77,-0.06,0.01,9.87
+Ridge A (alpha=3),2.49,3.26,17.97,-0.04,0.01,8.86
+Ridge A) sadece geçmiş tüketim (alpha=10),2.56,3.34,18.47,-0.01,0.01,6.36
+Ridge A (alpha=10),2.56,3.34,18.47,-0.01,0.01,6.36
+Ridge B) geçmiş + hafta sonu (alpha=10),2.7,3.45,19.48,-0.03,0.0,1.19
+Naive: geçen haftanın aynı günü,2.73,3.5,19.72,-0.1,,0.0
+"RandomForest A (derinlik=3, yaprak=5)",2.84,3.45,20.49,0.1,0.27,-3.92
+Ridge A) sadece geçmiş tüketim (alpha=100),2.91,3.65,21.02,0.05,0.0,-6.59
+"RandomForest A (derinlik=5, yaprak=5)",2.96,3.57,21.37,0.28,0.27,-8.37
+Ridge B) geçmiş + hafta sonu (alpha=100),3.0,3.7,21.65,0.05,0.01,-9.77
+Ridge A) sadece geçmiş tüketim (alpha=300),3.05,3.77,21.98,0.07,0.0,-11.48
+Ridge B) geçmiş + hafta sonu (alpha=300),3.08,3.79,22.26,0.07,0.0,-12.9
+Ridge C) geçmiş + hafta sonu + az hava (alpha=100),3.09,3.93,22.31,-0.45,0.0,-13.12
+Ridge A) sadece geçmiş tüketim (alpha=1000),3.11,3.83,22.41,0.07,0.0,-13.66
+Ridge C) geçmiş + hafta sonu + az hava (alpha=300),3.11,3.87,22.45,-0.16,0.0,-13.83
+Ridge B) geçmiş + hafta sonu (alpha=1000),3.12,3.84,22.51,0.07,0.0,-14.13
+Ridge C) geçmiş + hafta sonu + az hava (alpha=1000),3.12,3.86,22.55,-0.01,0.0,-14.34
+Naive: dünün tüketimi,3.21,4.63,23.18,0.1,,-17.57
+Ridge C) geçmiş + hafta sonu + az hava (alpha=10),3.25,4.28,23.46,-0.9,0.0,-18.98
+Ridge (alpha=100),3.35,4.07,24.19,0.08,0.01,-22.64
+Ridge (alpha=10),3.7,4.58,26.72,-0.03,0.01,-35.49
+Ridge (alpha=1),3.96,4.7,28.54,0.1,0.01,-44.75
+Ridge (alpha=0.1),4.01,4.72,28.97,0.43,0.01,-46.88
+"RandomForest (derinlik=3, yaprak=2)",4.12,4.95,29.74,-0.77,0.56,-50.81
+"RandomForest (derinlik=None, yaprak=5)",4.15,5.05,29.97,-1.21,0.37,-51.97
+"RandomForest (derinlik=None, yaprak=2)",4.15,4.99,29.97,-0.75,0.54,-52.0
+"RandomForest (derinlik=5, yaprak=5)",4.16,5.06,30.05,-1.19,0.59,-52.4
+"RandomForest (derinlik=5, yaprak=2)",4.18,5.0,30.2,-0.73,0.64,-53.14
+"RandomForest (derinlik=3, yaprak=5)",4.19,5.07,30.22,-1.2,0.54,-53.22

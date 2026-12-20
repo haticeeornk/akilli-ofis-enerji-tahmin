@@ -1,0 +1,5 @@
+,Ridge A (alpha=0.1),Baseline: geçen haftanın aynı günü
+MAE_kWh,3.28,3.57
+RMSE_kWh,4.14,5.42
+WAPE_%,24.06,26.16
+Ort_hata_kWh,0.7,-0.44
